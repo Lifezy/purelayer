@@ -1,0 +1,14 @@
+/artifacts/
+/dist/
+/tests/samples/
+*.psd
+*.psb
+*.bak
+*.tmp
+*.pdb
+*.exe
+*.user
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
